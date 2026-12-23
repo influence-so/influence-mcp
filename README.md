@@ -2,6 +2,8 @@
 
 # Influence
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-influence-so-influence-mcp-7cdd2458/badge.svg)](https://www.tensorblock.co/mcp/servers/github-influence-so-influence-mcp-7cdd2458)
+
 Influence is a social media management tool for planning campaigns, writing posts and scheduling content across your connected accounts. Its hosted MCP server lets compatible AI assistants use your saved brand voice to prepare drafts, schedule approved posts and read saved results in Insights. Review the exact post and attached media before approving publication or a schedule change.
 
 [Website](https://influence.so) · [How it works](https://influence.so/how-it-works) · [ChatGPT guide](https://influence.so/publish-from-chatgpt) · [Support](https://influence.so/support)
